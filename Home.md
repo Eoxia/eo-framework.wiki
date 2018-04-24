@@ -5,4 +5,4 @@ Si vous souhaitez comprendre le fonctionnement de EO Framework, vous êtes sur l
 1. Que fait EO-Framework ?
 2. L'initialisation de EO-Framework
 3. L'objet Config_Util
-4. 
+4. Utilisation de EO-Model

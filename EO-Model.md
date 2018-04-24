@@ -144,3 +144,47 @@ My_Product_Class::g();
 ```
 
 ## Utilisation de votre objet
+
+### GET
+
+```PHP
+$args = array(
+  'id'     => 1,
+);
+
+$product = My_Product_Class::g()->get( $args, true ); // Récupères le produit avec l'ID 1, le deuxième paramètre true permet de récupérer qu'une seule entrée.
+
+$args = array(
+  'status' => 'publish',
+);
+
+$products = My_Product_Class::g()->get( $args ); // Récupères tous les produits dont le status est à publish
+```
+
+Tous les paramètres utilisés pour la méthode "get" sont disponibles sur le codex de WordPress [WP_Query](https://codex.wordpress.org/Class_Reference/WP_Query)
+
+### CREATE
+
+```PHP
+$args = array(
+  'title' => 'Mon super produit',
+);
+
+$product = My_Product_Class::g()->create( $args ); // Créer le produit nommé "Mon super produit"
+```
+Tous les paramètres utilisés pour créer sont définis par le schéma et par le schéma parent, pour notre "Product_Class", nous avons étendu Post_Model, donc nous pouvons utiliser tous les paramètres de [celui-ci](https://github.com/Eoxia/eo-framework/blob/master/modules/wpeo-model/model/class-post-model.php).
+
+### UPDATE
+
+```PHP
+<?php 
+
+$args = array(
+  'id'    => 1,
+  'title' => 'Mon nouveau super produit',
+);
+
+$product = My_Product_Class::g()->update( $args ); // Renommes le produit 1 en "Mon nouveau super produit"
+```
+
+Same parameters say in "CREATE" chapter.

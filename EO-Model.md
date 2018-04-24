@@ -26,7 +26,7 @@ Considérons que notre produit doit avoir un prix, une tva et une couleur.
 Les index disponible pour définir un schéma:
 
 * type
-** float
+ * float
 ** integer
 ** array
 ** string

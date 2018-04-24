@@ -155,7 +155,7 @@ $args = array(
 $product = My_Product_Class::g()->get( $args, true ); // Récupères le produit avec l'ID 1, le deuxième paramètre true permet de récupérer qu'une seule entrée.
 
 $args = array(
-  'status' => 'publish',
+  'post_status' => 'publish',
 );
 
 $products = My_Product_Class::g()->get( $args ); // Récupères tous les produits dont le status est à publish

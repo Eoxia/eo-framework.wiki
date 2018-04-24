@@ -26,15 +26,15 @@ Considérons que notre produit doit avoir un prix, une tva et une couleur.
 Les index disponible pour définir un schéma:
 
 * type
- * float
-** integer
-** array
-** string
-** boolean
+  * float
+  * integer
+  * array
+  * string
+  * boolean
 * meta_type
-** single
-** multiple
-* default
+  * single
+  * multiple
+* default (Valeur par défaut de la donnée)
 
 Si **type** est égale **array**, vous pouvez utiliser array_type pour définir le type de donnée dans le tableau qui lui aussi prend les mêmes type de **type**.
 

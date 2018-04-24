@@ -177,8 +177,6 @@ Tous les paramètres utilisés pour créer sont définis par le schéma et par l
 ### UPDATE
 
 ```PHP
-<?php 
-
 $args = array(
   'id'    => 1,
   'title' => 'Mon nouveau super produit',
